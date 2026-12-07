@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Sai Praneeth! 👋
 
-<!--
-**saipraneethgeddam/saipraneethgeddam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an engineering student passionate about technology, software development, and building creative solutions to real-world problems.
+
+### 🚀 About Me
+- 🎓 I'm Engineering Student at NSRIT
+- 💻 Interested in Web Development and Software Engineering
+- 🌱 Currently learning Python, Java, HTML, CSS and JavaScript
+- 🛠️ Building interactive projects and practical applications
+- 🎯 Focused on improving my programming and problem-solving skills
+
+### 💻 Technical Skills
+- Languages: Python, Java, JavaScript
+- Web: HTML, CSS
+- Tools: VS Code, Git, GitHub
+- Deployment: Netlify
+
+### 🚀 Featured Projects
+**Beyond the Next Coach**
+- An interactive train-based mystery and horror game.
+- Live Demo: https://beyondthenextcoach.netlify.app/
+
+### 🎯 Goals
+- Improve my software development skills
+- Build innovative projects
+- Participate in hackathons
+- Collaborate with developers and learn new technologies
+
+### 🤝 Let's Connect
+- GitHub: You're already here!
+- LinkedIn: Add your LinkedIn profile URL here.
+
+---
+
+⭐ Thanks for visiting my profile!
